@@ -9,9 +9,8 @@ To control the position of motor having the following specifications using MATLA
 ## Apparatus Required:
 Computer with MATLAB software
 ## Theory: 
-<img width="1600" height="1320" alt="WhatsApp Image 2026-11-06 at 9 08 28 AM" src="https://github.com/user-attachments/assets/0a8181d7-dcc2-436d-a5a3-01f5408d987c" />
-<img width="1016" height="1599" alt="WhatsApp Image 2026-11-06 at 9 09 13 AM" src="https://github.com/user-attachments/assets/53b28e67-623a-4eb3-8923-8ccac72ed8ad" />
 
+<img width="495" height="1280" alt="image" src="https://github.com/user-attachments/assets/58181ffc-8402-4e2c-87ba-7ca1e55bf3f0" />
 
 ## Procedure:
 1.	Open MATLAB software
